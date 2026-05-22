@@ -1,9 +1,12 @@
-Pão com gergelim
-Hambúrguer
-Queijo
-Alface
+Pão inferior
 Molho especial
+Alface
+Queijo
+Hambúrguer
 Picles
 Cebola
+Pão do meio
+Molho especial
+Alface
 Hambúrguer
-Pão inferior
+Pão com gergelim
